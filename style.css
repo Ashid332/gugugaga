@@ -2182,6 +2182,7 @@ p {
     .timeline-node {
         padding: 2rem 1.5rem; 
         margin-left: 3rem;
+        width: calc(100% - 3rem);
     }
 
     .timeline-icon-box {
